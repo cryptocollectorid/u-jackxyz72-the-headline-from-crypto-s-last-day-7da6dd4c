@@ -8,7 +8,7 @@ A tiny program that writes one newspaper headline from crypto's last day to `/ou
 
 ## The headline
 
-> Crypto Crashes Again; Traders Blame a Tweet, the Fed, and Mercury in Retrograde
+> Crypto Dies Again; Traders Blame a Tweet, the Fed, and Mercury in Retrograde
 
 ## Run
 
